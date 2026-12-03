@@ -1,0 +1,17 @@
+[package]
+name = "zydra-jdwp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+zydra-proto.workspace = true
+zydra-abi.workspace = true
+tokio.workspace = true
+parking_lot.workspace = true
+bytes.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

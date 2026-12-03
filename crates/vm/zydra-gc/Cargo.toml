@@ -1,0 +1,12 @@
+[package]
+name = "zydra-gc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+zydra-abi.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

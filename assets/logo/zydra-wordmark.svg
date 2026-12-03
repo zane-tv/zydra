@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 64" width="264" height="64" fill="none">
+  <title>Zydra Horizontal Wordmark</title>
+  <g transform="translate(4, 4) scale(0.875)">
+    <path d="M14 24.5V19C14 14.029 18.029 10 23 10H45.2L37.4 17.8H23C22.337 17.8 21.8 18.337 21.8 19V22.5L14 24.5Z" fill="#0a0a0a"/>
+    <path d="M48.8 10H54L18.2 54H10L45.8 10H48.8Z" fill="#0a0a0a"/>
+    <path d="M50 39.5V45C50 49.971 45.971 54 41 54H18.8L26.6 46.2H41C41.663 46.2 42.2 45.663 42.2 45V41.5L50 39.5Z" fill="#0a0a0a"/>
+    <path d="M41.2 28.6H45.8L37.2 39.0H32.6L41.2 28.6Z" fill="#ff8868"/>
+  </g>
+  <text x="72" y="43" fill="#0a0a0a" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="34" font-weight="500" letter-spacing="-0.03em">Zydra</text>
+  <rect x="182" y="20" width="66" height="24" rx="12" fill="#f2ede5"/>
+  <text x="215" y="36" text-anchor="middle" fill="#0a0a0a" font-family="'Geist Mono', 'SF Mono', Menlo, monospace" font-size="11" font-weight="500" letter-spacing="-0.01em">ARM64</text>
+</svg>

@@ -1,0 +1,30 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+
+# Java clean-room runtime build outputs (rebuilt via runtime/*/build.sh)
+runtime/dex2jvm/build/
+runtime/android-framework/build/
+*.class
+
+# macOS bundles, installers & system metadata
+**/.DS_Store
+*.dmg
+*.app
+*.pkg
+
+# Logs, local state & secrets
+*.log
+.env
+.env.*
+!.env.example
+*.apk
+*.apks
+*.xapk
+*.apkm
+
+# Editor / IDE files
+.idea/
+.vscode/
+*.swp
+*.swo

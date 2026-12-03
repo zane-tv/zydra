@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <title>Zydra macOS App Icon — Sculptural Z (Speed + Implied Smartphone)</title>
+  <defs>
+    <clipPath id="squircle">
+      <rect x="100" y="100" width="824" height="824" rx="185" ry="185"/>
+    </clipPath>
+    <linearGradient id="bg-charcoal" x1="200" y1="100" x2="824" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#252527"/>
+      <stop offset="50%" stop-color="#151517"/>
+      <stop offset="100%" stop-color="#0b0b0c"/>
+    </linearGradient>
+    <radialGradient id="coral-orb" cx="76%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#ff8868" stop-opacity="0.52"/>
+      <stop offset="44%" stop-color="#ffa888" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ff8868" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studio-rim" cx="20%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark-cream" x1="180" y1="200" x2="820" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f9f8f6"/>
+      <stop offset="100%" stop-color="#e8e1d5"/>
+    </linearGradient>
+    <linearGradient id="coral-streak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc5ae"/>
+      <stop offset="55%" stop-color="#ff8868"/>
+      <stop offset="100%" stop-color="#e35b39"/>
+    </linearGradient>
+    <filter id="drop" x="60" y="70" width="904" height="904" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#drop)">
+    <g clip-path="url(#squircle)">
+      <rect x="100" y="100" width="824" height="824" fill="url(#bg-charcoal)"/>
+      <rect x="100" y="100" width="824" height="824" fill="url(#coral-orb)"/>
+      <rect x="100" y="100" width="824" height="824" fill="url(#studio-rim)"/>
+
+      <!-- Unified Sculptural Z with Implied Continuous Smartphone Bezel Curves (no clunky box!) -->
+      <g transform="translate(137.6, 137.6) scale(11.7)">
+        <!-- Upper continuous curved smartphone corner flowing seamlessly into top Z speed-blade -->
+        <path d="M14 24.5V19C14 14.029 18.029 10 23 10H45.2L37.4 17.8H23C22.337 17.8 21.8 18.337 21.8 19V22.5L14 24.5Z" fill="url(#mark-cream)"/>
+        <!-- Sweeping forward-slanted kinetic diagonal execution beam -->
+        <path d="M48.8 10H54L18.2 54H10L45.8 10H48.8Z" fill="url(#mark-cream)"/>
+        <!-- Lower opposing curved smartphone corner flowing symmetrically out of bottom Z blade -->
+        <path d="M50 39.5V45C50 49.971 45.971 54 41 54H18.8L26.6 46.2H41C41.663 46.2 42.2 45.663 42.2 45V41.5L50 39.5Z" fill="url(#mark-cream)"/>
+        <!-- Luminous coral speed echo sliver tucked in the lower negative-space pocket -->
+        <path d="M41.2 28.6H45.8L37.2 39.0H32.6L41.2 28.6Z" fill="url(#coral-streak)"/>
+      </g>
+    </g>
+
+    <rect x="101.5" y="101.5" width="821" height="821" rx="183.5" ry="183.5" stroke="#ffffff" stroke-opacity="0.18" stroke-width="3"/>
+  </g>
+</svg>

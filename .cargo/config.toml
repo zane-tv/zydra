@@ -1,0 +1,9 @@
+[alias]
+xtask = "run --package xtask --"
+
+[build]
+# Keep fast incremental debug builds across parallel lanes
+incremental = true
+
+[env]
+ZYDRA_API_LEVEL = "34"

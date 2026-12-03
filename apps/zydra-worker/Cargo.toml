@@ -1,0 +1,38 @@
+[package]
+name = "zydra-worker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+zydra-proto.workspace = true
+zydra-abi.workspace = true
+zydra-apk.workspace = true
+zydra-dex.workspace = true
+zydra-gc.workspace = true
+zydra-interp.workspace = true
+zydra-jit.workspace = true
+zydra-jdwp.workspace = true
+zydra-elf.workspace = true
+zydra-bionic.workspace = true
+zydra-shims.workspace = true
+zydra-fw-core.workspace = true
+zydra-fw-ui.workspace = true
+zydra-fw-web.workspace = true
+zydra-fw-gms.workspace = true
+zydra-render-2d.workspace = true
+zydra-render-gles.workspace = true
+zydra-media.workspace = true
+zydra-vfs.workspace = true
+zydra-sandbox.workspace = true
+zydra-net.workspace = true
+zydra-device.workspace = true
+tokio.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+image.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true

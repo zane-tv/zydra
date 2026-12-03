@@ -1,0 +1,24 @@
+[package]
+name = "zydra-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+zydra-proto.workspace = true
+zydra-abi.workspace = true
+async-trait.workspace = true
+tokio.workspace = true
+dashmap.workspace = true
+parking_lot.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+base64.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

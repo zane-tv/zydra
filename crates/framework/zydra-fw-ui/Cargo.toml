@@ -1,0 +1,13 @@
+[package]
+name = "zydra-fw-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+zydra-abi.workspace = true
+zydra-fw-core.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

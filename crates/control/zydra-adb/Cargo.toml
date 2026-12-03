@@ -1,0 +1,17 @@
+[package]
+name = "zydra-adb"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+zydra-proto.workspace = true
+zydra-abi.workspace = true
+tokio.workspace = true
+bytes.workspace = true
+base64.workspace = true
+hex.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

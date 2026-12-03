@@ -1,0 +1,10 @@
+[package]
+name = "zydra-theme"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zydra-types.workspace = true
+gpui = { workspace = true, features = ["runtime_shaders"] }
+gpui-component.workspace = true

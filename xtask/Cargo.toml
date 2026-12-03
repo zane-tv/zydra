@@ -1,0 +1,20 @@
+[package]
+name = "xtask"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+zydra-abi.workspace = true
+zydra-apk.workspace = true
+zydra-daemon.workspace = true
+zydra-dex.workspace = true
+zydra-proto.workspace = true
+zydra-sandbox.workspace = true
+zydra-types.workspace = true
+zydra-vfs.workspace = true

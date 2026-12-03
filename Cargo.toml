@@ -1,0 +1,170 @@
+[workspace]
+resolver = "2"
+members = [
+    # Layer 0 — Frozen Contracts
+    "crates/core/zydra-types",
+    "crates/core/zydra-proto",
+    "crates/core/zydra-abi",
+
+    # Lane A — Package & DEX Frontend
+    "crates/dex/zydra-apk",
+    "crates/dex/zydra-dex",
+
+    # Lane B — Clean-Room DEX VM, GC, Cranelift JIT/AOT & JDWP/Hooks
+    "crates/vm/zydra-gc",
+    "crates/vm/zydra-interp",
+    "crates/vm/zydra-jit",
+    "crates/vm/zydra-jdwp",
+
+    # Lane C — ARM64 ELF Loader, Bionic Libc Shim & Native Shims
+    "crates/native/zydra-elf",
+    "crates/native/zydra-bionic",
+    "crates/native/zydra-shims",
+
+    # Lane D — Android 14 (API 34) Framework
+    "crates/framework/zydra-fw-core",
+    "crates/framework/zydra-fw-ui",
+    "crates/framework/zydra-fw-web",
+    "crates/framework/zydra-fw-gms",
+
+    # Lane E — Pure-Rust GPU Rendering (Vello/wgpu/naga) & Media
+    "crates/render/zydra-render-2d",
+    "crates/render/zydra-render-gles",
+    "crates/render/zydra-media",
+
+    # Lane F — Security Sandbox, VFS, Network Proxy & Virtual Device
+    "crates/sys/zydra-vfs",
+    "crates/sys/zydra-sandbox",
+    "crates/sys/zydra-net",
+    "crates/sys/zydra-device",
+
+    # Lane G — Control Plane, Daemon, ADB/JDWP, REST/WS API & MCP
+    "crates/control/zydra-daemon",
+    "crates/control/zydra-client",
+    "crates/control/zydra-adb",
+    "crates/control/zydra-api",
+    "crates/control/zydra-mcp",
+
+    # Lane H — GPUI Desktop App (DESIGN.md)
+    "crates/ui/zydra-theme",
+    "crates/ui/zydra-ui-fleet",
+    "crates/ui/zydra-ui-player",
+
+    # Layer 3 — Executables & Build/Packaging Tooling
+    "apps/zydra-worker",
+    "apps/zydra-daemon-bin",
+    "apps/zydra-cli",
+    "apps/zydra-desktop",
+    "xtask",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["Zydra Contributors"]
+rust-version = "1.89.0"
+
+[workspace.dependencies]
+# Internal Layer-0 Contracts
+zydra-types = { path = "crates/core/zydra-types" }
+zydra-proto = { path = "crates/core/zydra-proto" }
+zydra-abi = { path = "crates/core/zydra-abi" }
+
+# Internal Lane Crates
+zydra-apk = { path = "crates/dex/zydra-apk" }
+zydra-dex = { path = "crates/dex/zydra-dex" }
+zydra-gc = { path = "crates/vm/zydra-gc" }
+zydra-interp = { path = "crates/vm/zydra-interp" }
+zydra-jit = { path = "crates/vm/zydra-jit" }
+zydra-jdwp = { path = "crates/vm/zydra-jdwp" }
+zydra-elf = { path = "crates/native/zydra-elf" }
+zydra-bionic = { path = "crates/native/zydra-bionic" }
+zydra-shims = { path = "crates/native/zydra-shims" }
+zydra-fw-core = { path = "crates/framework/zydra-fw-core" }
+zydra-fw-ui = { path = "crates/framework/zydra-fw-ui" }
+zydra-fw-web = { path = "crates/framework/zydra-fw-web" }
+zydra-fw-gms = { path = "crates/framework/zydra-fw-gms" }
+zydra-render-2d = { path = "crates/render/zydra-render-2d" }
+zydra-render-gles = { path = "crates/render/zydra-render-gles" }
+zydra-media = { path = "crates/render/zydra-media" }
+zydra-vfs = { path = "crates/sys/zydra-vfs" }
+zydra-sandbox = { path = "crates/sys/zydra-sandbox" }
+zydra-net = { path = "crates/sys/zydra-net" }
+zydra-device = { path = "crates/sys/zydra-device" }
+zydra-daemon = { path = "crates/control/zydra-daemon" }
+zydra-client = { path = "crates/control/zydra-client" }
+zydra-adb = { path = "crates/control/zydra-adb" }
+zydra-api = { path = "crates/control/zydra-api" }
+zydra-mcp = { path = "crates/control/zydra-mcp" }
+zydra-theme = { path = "crates/ui/zydra-theme" }
+zydra-ui-fleet = { path = "crates/ui/zydra-ui-fleet" }
+zydra-ui-player = { path = "crates/ui/zydra-ui-player" }
+zydra-worker = { path = "apps/zydra-worker" }
+
+# Core / Async / Serialization
+anyhow = "1"
+async-trait = "0.1"
+base64 = "0.22"
+bitflags = "2"
+bytes = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive"] }
+dashmap = "6"
+flate2 = "1.1"
+futures-util = "0.3"
+hex = "0.4"
+libc = "0.2"
+parking_lot = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+thiserror = "2"
+tokio = { version = "1.48", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Binary formats, DB & Cryptography
+goblin = "0.10"
+rcgen = "0.13"
+rusqlite = { version = "0.32", features = ["bundled"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+# Cranelift JIT / AOT (MSRV <= 1.86)
+cranelift-codegen = "0.123"
+cranelift-frontend = "0.123"
+cranelift-jit = "0.123"
+cranelift-module = "0.123"
+cranelift-native = "0.123"
+cranelift-object = "0.123"
+
+# Pure-Rust GPU & 2D Rendering / Text / Images
+cosmic-text = "0.14"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+naga = { version = "30", features = ["glsl-in", "wgsl-out"] }
+png = "0.17"
+tiny-skia = "0.11"
+vello = "0.12"
+wgpu = "30"
+
+# HTTP / WebSocket / MCP
+axum = { version = "0.8", features = ["ws", "json", "macros"] }
+tower = "0.5"
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+
+# macOS Objective-C / WebKit bindings
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-web-kit = "0.3"
+
+# GPUI Desktop UI (Apache-2.0)
+gpui = "0.2.2"
+gpui-component = "0.5.1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
