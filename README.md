@@ -156,8 +156,8 @@ For deep implementation details, see [`ARCHITECTURE.md`](ARCHITECTURE.md), [`DES
 
 ### 1. Build the Clean-Room Runtime JARs
 ```bash
-git clone https://github.com/zane-tv/Zydra.git
-cd Zydra
+git clone https://github.com/zane-tv/zydra.git
+cd zydra
 
 # Compile Apache-2.0 dex2jvm translator & clean-room Android 14 Framework shim (~3s)
 ./runtime/dex2jvm/build.sh
