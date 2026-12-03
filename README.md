@@ -2,7 +2,7 @@
   <img src="assets/logo/zydra-app-icon.svg" alt="Zydra" width="96" height="96" />
   <h1>Zydra</h1>
   <p>
-    <strong>VM-free native Android 14 (API 34) application runtime &amp; multi-instance fleet control plane for Apple Silicon Macs — built in Rust + GPUI.</strong>
+    <strong>VM-free native Android 14 (API 34) application runtime &amp; multi-instance fleet control plane for Apple Silicon Macs.</strong>
   </p>
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-E8613C?style=flat-square" alt="License: Apache-2.0" /></a>
